@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A-DOJO"
+            android:textColor="#D4AF37"
+            android:textStyle="bold"
+            android:textSize="34sp"
+            android:fontFamily="sans-serif-black"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LOG A WORKOUT"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Workout Name -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WORKOUT"
+            android:textColor="#D4AF37"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etTechnique"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gold_card"
+            android:hint="Push-ups / Running / Karate..."
+            android:textColorHint="#444444"
+            android:padding="14dp"
+            android:textColor="#111111"
+            android:textSize="16sp"/>
+
+        <!-- Duration -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DURATION (MINUTES)"
+            android:textColor="#D4AF37"
+            android:textStyle="bold"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gold_card"
+            android:hint="30"
+            android:textColorHint="#444444"
+            android:inputType="number"
+            android:padding="14dp"
+            android:textColor="#111111"
+            android:textSize="16sp"/>
+
+        <!-- Notes -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOTES"
+            android:textColor="#D4AF37"
+            android:textStyle="bold"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"/>
+
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:background="@drawable/gold_card"
+            android:gravity="top|start"
+            android:hint="Add workout notes..."
+            android:textColorHint="#444444"
+            android:padding="14dp"
+            android:textColor="#111111"
+            android:textSize="16sp"/>
+
+        <!-- Save Button -->
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSaveTraining"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/gold_button"
+            android:text="💾 SAVE WORKOUT"
+            android:textAllCaps="false"
+            android:textColor="#111111"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150846740013",
+    "project_id": "karatetracker-555a2",
+    "storage_bucket": "karatetracker-555a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150846740013:android:1005bc48fc4a29fb448aa4",
+        "android_client_info": {
+          "package_name": "com.example.karatetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClOCvo3smqJTRuMEn9t0Z8gLDaeCggddw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

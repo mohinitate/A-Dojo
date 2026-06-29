@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="140dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/gold_card"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtTechnique"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🥋 Kick"
+        android:textColor="#111111"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:maxLines="2"
+        android:gravity="center"/>
+
+    <View
+        android:layout_width="60dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:background="#8B6B00"/>
+
+    <TextView
+        android:id="@+id/txtDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⏱ 30 min"
+        android:textColor="#111111"
+        android:textStyle="bold"
+        android:textSize="18sp"/>
+
+</LinearLayout>
